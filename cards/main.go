@@ -1,11 +1,13 @@
 package main
 
 func main() {
-	// var card string = "Ace of Spades"
-	deck := newDeck()
-	deck.print()
-}
+	// dealer := newDeck()
+	// dealer.saveToFile("saveDeck")
 
-func newCard() string {
-	return "Five of Diamonds"
+	// loadDeck := loadDeck("saveDeck")
+	// loadDeck.print()
+
+	dealer := newDeck()
+	dealer.shuffle()
+	dealer.print()
 }
